@@ -1,4 +1,20 @@
-## Hi there 👋
+<h2>SeungMin Lee</h2>
+
+- 🔍 [블로그](https://hokkom.tistory.com/)
+- 🧩 [이력서](https://esm712.github.io/resume-nextjs/)
+
+### About Me
+
+- 🎓 majored in **computer science**
+- 🚀 currently working as a **ERP System engineer**
+
+### Experience
+- Invite - ERP System Engineer <i>(2025.01 ~ )</i>
+- Samsung SW Academy For Youth(9th) <i>(2023.01 ~ 2023.12)</i>
+- Software Engineer Lab <i>(2022.01 ~ 2022.12)</i>
+
+### Programming Stats
+<img height="180rem" src="http://mazassumnida.wtf/api/v2/generate_badge?boj=712esm"></img>
 
 <!--
 **esm712/esm712** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
