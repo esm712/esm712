@@ -9,7 +9,8 @@
 - 🚀 currently working as a **ERP System engineer**
 
 ### Experience
-- Invite - ERP System Engineer <i>(2025.01 ~ )</i>
+- Ministry of Personnel Management(MPM) - E-saram Common Platform Operation Engineer <i>(2026.06 ~ )</i>
+- Invite - ERP System Engineer <i>(2025.01 ~ 2026.02)</i>
 - Samsung SW Academy For Youth(9th) <i>(2023.01 ~ 2023.12)</i>
 - Software Engineer Lab <i>(2022.01 ~ 2022.12)</i>
 
